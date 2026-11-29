@@ -1,0 +1,6 @@
+{
+  "appId": "com.vancouverbid.game",
+  "appName": "Vancouver Bid Game",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
